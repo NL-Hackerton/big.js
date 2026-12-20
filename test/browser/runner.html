@@ -56,7 +56,7 @@ function load() {
         document.body.innerHTML += '<div style="color:red">&nbsp;Test script failed - see error console.</div>';
       }
       head.removeChild(script);
-      count = script = null;
+      var count = script = null;
       document.body.scrollIntoView(false);
       setTimeout(load, 0);
     }
